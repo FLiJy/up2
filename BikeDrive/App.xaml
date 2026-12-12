@@ -4,14 +4,12 @@
              xmlns:local="clr-namespace:BikeDrive"
              StartupUri="LoginWindow.xaml">
     <Application.Resources>
-        <!-- Руководство по стилю: основной фон, дополнительный фон, акцент -->
         <SolidColorBrush x:Key="MainBackground" Color="#FFFFFF" />
         <SolidColorBrush x:Key="AdditionalBackground" Color="#6A5ACD" />
         <SolidColorBrush x:Key="AccentBrush" Color="#4B0082" />
         <SolidColorBrush x:Key="HeaderTextBrush" Color="White" />
         <SolidColorBrush x:Key="ButtonTextBrush" Color="White" />
 
-        <!-- Кнопка целевого действия (акцентный цвет) -->
         <Style TargetType="Button">
             <Setter Property="Background" Value="{StaticResource AccentBrush}" />
             <Setter Property="Foreground" Value="{StaticResource ButtonTextBrush}" />
@@ -39,7 +37,6 @@
             </Setter>
         </Style>
 
-        <!-- Второстепенная кнопка (дополнительный фон) -->
         <Style x:Key="SecondaryButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
             <Setter Property="Background" Value="{StaticResource AdditionalBackground}" />
             <Setter Property="Foreground" Value="{StaticResource HeaderTextBrush}" />
