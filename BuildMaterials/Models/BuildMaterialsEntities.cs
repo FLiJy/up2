@@ -1,5 +1,5 @@
 ﻿using System.Data.Entity;
-
+using System;
 namespace BuildMaterials
 {
     /// <summary>Контекст Entity Framework для базы данных (подключение «BuildMaterialsEntities» в App.config).</summary>
