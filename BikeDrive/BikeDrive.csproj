@@ -73,6 +73,18 @@
     <Compile Include="LoginWindow.xaml.cs">
       <DependentUpon>LoginWindow.xaml</DependentUpon>
     </Compile>
+    <Compile Include="Models\BikeDriveEntities.cs" />
+    <Compile Include="Models\Categories.cs" />
+    <Compile Include="Models\Manufacturers.cs" />
+    <Compile Include="Models\OrderItems.cs" />
+    <Compile Include="Models\Orders.cs" />
+    <Compile Include="Models\OrderStatuses.cs" />
+    <Compile Include="Models\PickupPoints.cs" />
+    <Compile Include="Models\Products.cs" />
+    <Compile Include="Models\Roles.cs" />
+    <Compile Include="Models\Suppliers.cs" />
+    <Compile Include="Models\Units.cs" />
+    <Compile Include="Models\Users.cs" />
     <Compile Include="OrderEditWindow.xaml.cs">
       <DependentUpon>OrderEditWindow.xaml</DependentUpon>
     </Compile>
