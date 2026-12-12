@@ -189,6 +189,7 @@
     <Content Include="Images\UER2QD.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
+    <Content Include="БД\СкриптБДСтройматериалы.sql" />
     <Resource Include="Resources\icon.ico" />
     <Resource Include="Resources\icon.png" />
     <Resource Include="Resources\picture.png" />
