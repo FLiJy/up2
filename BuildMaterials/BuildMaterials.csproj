@@ -159,16 +159,36 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <Resource Include="Images\2G3280.jpg" />
-    <Resource Include="Images\3L7RCZ.jpg" />
-    <Resource Include="Images\3XBOTN.jpg" />
-    <Resource Include="Images\BPV4MM.jpg" />
-    <Resource Include="Images\F895RB.jpg" />
-    <Resource Include="Images\JVL42J.jpg" />
-    <Resource Include="Images\MIO8YV.jpg" />
-    <Resource Include="Images\PMEZMH.jpg" />
-    <Resource Include="Images\S72AM3.jpg" />
-    <Resource Include="Images\UER2QD.jpg" />
+    <Content Include="Images\2G3280.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\3L7RCZ.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\3XBOTN.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\BPV4MM.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\F895RB.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\JVL42J.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\MIO8YV.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\PMEZMH.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\S72AM3.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\UER2QD.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
     <Resource Include="Resources\icon.ico" />
     <Resource Include="Resources\icon.png" />
     <Resource Include="Resources\picture.png" />
