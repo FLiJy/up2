@@ -8,7 +8,7 @@ namespace ToyWorld
 {
     internal class Core
     {
-        public static ToyWorldDBEntities Context = new ToyWorldDBEntities();
+        public static ToyWorldEntities DB = new ToyWorldEntities();
 
         public static Users CurrentUser;
     }
