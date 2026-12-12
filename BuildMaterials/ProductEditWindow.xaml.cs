@@ -219,8 +219,6 @@ namespace BuildMaterials
                 }
 
                 Core.DB.SaveChanges();
-
-                // при замене фото старый файл удаляется из папки приложения
                 if (savedPhoto != null)
                 {
                     DbHelper.DeletePhotoIfUnused(oldPhoto, product.ProductId);
