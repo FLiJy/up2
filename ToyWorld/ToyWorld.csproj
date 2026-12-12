@@ -191,6 +191,7 @@
     <Content Include="Images\9.jpg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
+    <Content Include="db\СкриптБДИгрушки.sql" />
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Resources\icon.ico" />
