@@ -8,7 +8,7 @@ namespace BikeDrive
 {
     internal class Core
     {
-        public static BikeDriveDBEntities DB = new BikeDriveDBEntities();
+        public static BikeDriveEntities DB = new BikeDriveEntities();
 
         public static Users CurrentUser;
     }
